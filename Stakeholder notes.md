@@ -1,0 +1,29 @@
+## 5/02/2026 Run over meeting with Bruce Trevarthen ~1 hour
+
+I hosted a meeting with Bruce to run over my problem statement and some ideas I had around making beekeeping more regenerative and how to make it more accessible for beginners to help me gather my idea in the general direction I wanted to go in. Through the meeting he gave me several valuable points which are all listed below.
+
+Do you think it's a good idea to start with a vanilla beehive that accounts for but does not include any of the features that I want to add but has accommodation for them?
+
+He thought this was a good idea and suggested that it would be good to break down the more individual problems of beekeeping for beginners and try to integrate the ones that would be easier to effectively introduce in the small amount of time. With the idea of focusing on one idea at a time rather than tackling them all at once. Bruce also suggested it would be a good idea to pick the topic that best relates to what outcome I want to produce. For instance if I wanted to make a full bee hive it might be a good idea to look into a new honey extraction method as that is relevant to the whole hive texture.
+
+After running over the problem statement with Bruce he mentioned about it being a bit broad for the time scope and it would be better to dial it into one core problem that I can build off.
+
+After asking Bruce if there are any other core problems I should consider Bruce referred to Varro mite, bad brood and wasps as considerable options.
+
+One of the core points that me and Bruce ended up talking about is honey extraction with the particular problems around it being hard to harvest all the honey without making a huge mess. Some other problems were that harvesting honey can be an expensive hidden cost for beginners and that the cheaper options are not very regenerative. Originally I was going to go with a crush and strain method but after Bruce highlighted the amount of energy it takes for bees to produce wax I evaluated the recognitiveness of the design decision and decided that there are better options out there. 
+
+After asking Bruce if he had any better options in particular he brought up the idea of the microhive harvester which is a project one of his friends had been working on. After looking more deeply into this I found out it is a system with smaller detachable frame pods that you put in a smaller portable extractor with the focus on cleaner more portable extraction. While this concept looked cool and gave me some good ideas I still do not think this is an optimal method and am currently looking into gravity feed systems that require no extra equipment.
+
+Another thing that was brought up in the meeting was that it's a good idea to explore and develop these new systems, but you need to consider why they were like that in the first place. This statement has really made me think about whether an invasion is good because of the new technology or its because the idea has hidden drawbacks and has already been explored. Bruce brought up this example of brood boxes and how they could be put at the top where they are accessible but what effect might they have on the bees that you don't know about yet, it's clearly at the bottom for a reason and before your try change something like that understand the why.
+
+Me and Bruce also talked over the idea of integrating tracking as he has had experience in that field in particular. One of the key elements we talked about was the sensing vibrations in a hive to determine how calm the bees are. Bruce brought up how bees are hard to distinguish from the wind but if i did try to track it bees resonate at around 500hz. One key point of this conversation is the connectivity between the hive and the person's phone and how that would be achieved. Because it's likely on a smaller plot a couple of potential methods to explore could be wifi bluetooth and cable. Bruce also suggested skipping the whole active tracking and using ai imagery models to tell directly what the stats are when you open I hive. Currently I am still against this as it sounds like a pain to optimise in the time I have and very tricky to debug if something goes wrong.
+
+One question I had for Bruce was why some hives have queens excluders and others don't. Bruce bought up the idea of a natural hive layout on the condition of a good queen. IIf you have a good queen they will lay the brood in the center and leave the outer frames for the honey. This concept means that a beekeeper can just harvest the outer frames and not worry about the rest, hives like topbar and Wahh take advantage of this concept.
+
+Bruce also talked about how the problem of accessibility in terms of lifting the hive boxes is not a big problem that has already been saturated and how it might be a good idea to skip out on it. Especially because most hives only have around 3 boxes to lift maximum.
+
+He also told me about how a lot of the plastic hive designs out there don't let the hive breathe correctly which can cause problems with bacteria and temperature management.
+
+Bruce informed me on how propolis can be a big problem in more complex systems as bees will try to fill up any gap below 6mm with a strong resin based glue that they produce.
+
+Overall from this meeting it shifted my perception from looking at solving all the problems into more the honey extraction side with the potential of the others in mid latter. From this meeting I learned that shrinking frame sizes is a good idea that will help make extraction easier. On the live problems around keeping hives healthy a big problem is early prevention and how beginner beekeepers don't have the knowledge to prevent issues before they get out of hand. Going forward I'm going to develop a hive based just on honey extraction with the idea of making it modifiable enough to add the smart tracking features if time allows.
