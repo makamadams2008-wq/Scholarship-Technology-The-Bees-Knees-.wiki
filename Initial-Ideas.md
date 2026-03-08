@@ -16,6 +16,5 @@ Initial Ideas
 
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/7a27378e-ee52-4364-8c40-5a771e7e1e9c" />
 
-<img width="480" height="269" alt="image" src="https://github.com/user-attachments/assets/4d085ed3-ca6b-47a1-b79a-a96d096a23cc" />
-
+<img width="960" height="537" alt="image" src="https://github.com/user-attachments/assets/7c93b04f-d6a1-4371-bdeb-f2ac16f90e65" />
 
