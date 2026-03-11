@@ -1,2 +1,3 @@
-Initial Ideas
+Initial Ideas:
+
 
