@@ -27,3 +27,45 @@ He also told me about how a lot of the plastic hive designs out there don't let 
 Bruce informed me on how propolis can be a big problem in more complex systems as bees will try to fill up any gap below 6mm with a strong resin based glue that they produce.
 
 Overall from this meeting it shifted my perception from looking at solving all the problems into more the honey extraction side with the potential of the others in mid latter. From this meeting I learned that shrinking frame sizes is a good idea that will help make extraction easier. On the live problems around keeping hives healthy a big problem is early prevention and how beginner beekeepers don't have the knowledge to prevent issues before they get out of hand. Going forward I'm going to develop a hive based just on honey extraction with the idea of making it modifiable enough to add the smart tracking features if time allows.
+
+## 18/03/2026 Run over meeting after shape devlopment with Bruce Trevarthen ~1 hour
+
+In the meeting me and burce ran over the conceptial designes and shape devlopment wqwere he gave me some feedback ready for development 1
+
+Fist we wnet over my concept 1 his favorute the heganal hive split into 3 roubus
+
+He gave feedback on adding deviders to the hives too add some functronality with exspanding froma one hive unit to a multi hive unit. 
+
+We also talked about how the deviders should slide inand get locked by 3d printable caps and how burr comb is a consideration. 
+
+We than went over the different shape devlopments where he favourid the simplsit design making a note on how the inlayed features would cuase problems with mosture build up buiut a overhanfg could actualy help with this like found in thew more japanies style hive 
+
+He also liked the idea of a vertical feeding unit on the back of hive 5 but stated how the deisgn could be problomatic with concentrations and how the sytem rewquires a constant top up(Relfection on this i now thing a sliding setup with smaller "Packages" might be a stratagy)
+
+We than talked about materials and joinary teqnuiqes where the hive box tops and bottoms msut be flat so no rtabbits or toung and grove (He also made a not on durability)
+
+Bruce stated thaat alignment is not likly a probme in the hive.
+
+He agreed that a more exspencive wood matreial might be worth looking into
+
+He liked all the ideas of sensors with the temriture sesnor being agreat idea and supper pratical
+
+He also said that a load cell was a ge=reat idea and i could even use it to track hive activity as the colany wieghs up to 5kg itself and liked my diea of auto logging hive inspections
+
+Humidty sensors also seemed like a good idea iin his eyes.
+
+Bruce foudn the idea of a Ph sensor intersting with the feromonsing sensing a interesting diea to look into if i have time 
+
+He liked the idea of the microphone and stated that its not as ahrd as i think 
+
+he liekd the idea opf two esp32 comingcating with hubs as it made  it nice and modular becuase one esp32 could be conected to celular(Great for testing but not good for a final product)
+
+Overall sensor l;ocation was brought up where he said the struts to the center where a ideal location 
+
+He liked the idea fo solar and batetry and told me i should consder the WH for my concusion 
+
+Overall the meeting went very well and he was pleased with my progress from the looks of thigs he saw this as a real product and seemed to be very partonate 
+
+Bruce also said he copuld send me down some sensors that are sitting around his office. 
+
+He has contunied to be supper helpfull
